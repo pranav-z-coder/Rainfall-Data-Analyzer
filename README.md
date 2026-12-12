@@ -15,13 +15,14 @@ A Python-based application for analyzing monthly rainfall data using CSV files a
 - Python
 - Pandas
 - Matplotlib
+- NumPy
 
 ## Installation
 
 Install the required libraries:
 
 ```bash
-pip install pandas matplotlib
+pip install numpy pandas matplotlib
 ```
 
 ## How to Run
